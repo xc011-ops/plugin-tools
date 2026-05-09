@@ -31,14 +31,14 @@
     "enquirer": "^2.4.1",
     "find-up": "^7.0.0",
     "glob": "^11.0.0",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "jsonc-parser": "^3.3.1",
     "minimist": "^1.2.8",
     "recast": "^0.23.11",
     "semver": "^7.3.5",
     "title-case": "^4.3.0",
     "which": "^5.0.0",
-    "yaml": "^2.7.0"
+    "yaml": "^2.8.4"
   },
   "devDependencies": {
     "@libs/output": "^1.0.2",
